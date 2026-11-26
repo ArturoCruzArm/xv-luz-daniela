@@ -1,8 +1,8 @@
 /* Service Worker — XV Años Luz Daniela Moreno Cuevas
    Shell: red primero con respaldo en caché.
    Imágenes: caché primero (las fotos no cambian). */
-const CACHE_SHELL  = 'luzdaniela-shell-v2';
-const CACHE_IMAGES = 'luzdaniela-images-v1';
+const CACHE_SHELL  = 'luzdaniela-shell-v3';
+const CACHE_IMAGES = 'luzdaniela-images-v2';
 
 const SHELL = [
     './',
